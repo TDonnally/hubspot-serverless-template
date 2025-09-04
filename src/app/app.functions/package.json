@@ -1,0 +1,9 @@
+{
+  "name": "hubspot-fedex-serverless",
+  "private": true,
+  "type": "commonjs",
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "fast-xml-parser": "^4.4.1"
+  }
+}

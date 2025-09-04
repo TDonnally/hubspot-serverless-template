@@ -1,0 +1,20 @@
+{
+  "appFunctions": {
+    "pipettePing": {
+      "file": "ping.js",
+      "secrets": [],
+      "endpoint": {
+        "path": "pipette-ping",
+        "method": ["POST"]
+      }
+    },
+    "shipLabel": {
+      "file": "shipLabel.js",
+      "secrets": ["FEDEX_KEY","FEDEX_PASSWORD","FEDEX_ACCOUNT","FEDEX_METER","FEDEX_URL"],
+      "endpoint": {
+        "path": "ship-label",
+        "method": ["POST"]
+      }
+    }
+  }
+}
