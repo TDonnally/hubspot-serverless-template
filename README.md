@@ -1,6 +1,6 @@
-# HubSpot Getting Started Project Template
+# HubSpot Project Template
 
-This is the Getting Started project for HubSpot developer projects. It contains a private app, and a serverless function that the CRM card is able to interact with. This code is intended to help developers get up and running with developer projects quickly and easily.
+This is the standard Hubspot project template but with the addition of a ping endpoint for testing the initial setup.
 
 ## Requirements
 
@@ -12,6 +12,6 @@ There are a few things that must be set up before you can make use of this getti
 
 ## Usage
 
-The HubSpot CLI enables you to run this project locally so that you may test and iterate quickly. Getting started is simple, just run this HubSpot CLI command in your project directory and follow the prompts:
+Run this HubSpot CLI command in your project directory and follow the prompts:
 
 `hs project dev`
